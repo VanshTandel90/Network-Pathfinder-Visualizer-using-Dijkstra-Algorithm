@@ -1,0 +1,40 @@
+####################################################################################################
+#              L              L              L              L              L              L        #
+#              L              L              L              L              L              L        #
+#              W              G              S              W              S              L        #
+#              L              L              L              L              L              L        #
+#              L              L              L              L              L              L        #
+#LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL#
+#              L              L              L              L              L              L        #
+#              L              L              L              L              L              L        #
+#              L              L              L              L              L              L        #
+#              L              L              L              L              L              L        #
+#              L              L              L              L              L              L        #
+#LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL#
+#              L              L              L              L              L              L        #
+#              L              L              L              L              L              L        #
+#              S              W              F              L              S              G        #
+#              L              L              L              L              L              L        #
+#              L              L              L              L              L              L        #
+#LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL#
+#              L              L              L              L              L              L        #
+#              L              L              L              L              L              L        #
+#              L              L              L              L              L              L        #
+#              L              L              L              L              L              L        #
+#              L              L              L              L              L              L        #
+#LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL#
+#              L              L              L              L              L              L        #
+#              L              L              L              L              L              L        #
+#              F              L              S              L              W              L        #
+#              L              L              L              L              L              L        #
+#              L              L              L              L              L              L        #
+#LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL#
+#              L              L              L              L              L              L        #
+#              L              L              L              L              L              L        #
+#              G              L              L              S              L              L        #
+#              L              L              L              L              L              L        #
+#              L              L              L              L              L              L        #
+#LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL#
+#              L              L              L              L              L              L        #
+#              L              L              L              L              L              L        #
+####################################################################################################

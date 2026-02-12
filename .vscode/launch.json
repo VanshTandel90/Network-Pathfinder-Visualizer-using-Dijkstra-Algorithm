@@ -1,0 +1,77 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "NetworkTopologyWithDijkstra_c34f73a7"
+        },
+        {
+            "type": "java",
+            "name": "MapGenerator",
+            "request": "launch",
+            "mainClass": "MapGenerator",
+            "projectName": "NetworkTopologyWithDijkstra_e0408d54"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "NetworkTopologyWithDijkstra_e0408d54"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "MapAhedabad_cee6b8c1"
+        },
+        {
+            "type": "java",
+            "name": "Map",
+            "request": "launch",
+            "mainClass": "Map",
+            "projectName": "MapAhedabad_acfa870e"
+        },
+        {
+            "type": "java",
+            "name": "Map",
+            "request": "launch",
+            "mainClass": "path_finder.Map",
+            "projectName": "MapAhedabad_acfa870e"
+        },
+        {
+            "type": "java",
+            "name": "Map",
+            "request": "launch",
+            "mainClass": "path_finder.Map",
+            "projectName": "MapAhedabad_1a573cc8"
+        },
+        {
+            "type": "java",
+            "name": "Map",
+            "request": "launch",
+            "mainClass": "path_finder.Map",
+            "projectName": "MapAhedabad_74c5b20f"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "Map",
+            "request": "launch",
+            "mainClass": "Dijkstra.Map",
+            "projectName": "MapAhedabad_74c5b20f"
+        }
+    ]
+}
